@@ -1,0 +1,11 @@
+# python
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# data or envs (adjust to your needs)
+.env
+data/
+*.sqlite
